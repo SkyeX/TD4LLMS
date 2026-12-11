@@ -1,3 +1,8 @@
+# export_on_save.py
+# Execute DAT callback that re-runs export_network after each project save.
+#
+# v1.0 · 2026-12-05 · first version
+
 """
 Callbacks for an Execute DAT named `export_on_save`, placed in the same COMP as
 the `export_network` Text DAT. Re-runs the export after the project is saved.

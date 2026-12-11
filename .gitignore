@@ -17,6 +17,7 @@ Thumbs.db
 
 # Exports (meant for LLMs, not for git)
 *_network_export.json
+*_network_export.jsonl
 *_network_export_files/
 *_network_export_history/
 !example_network_export.json

@@ -4,13 +4,15 @@ Export your TouchDesigner network to JSON so LLMs can understand your project.
 
 TD4LLMs serializes your entire TD network — operators, parameters, connections, and hierarchy — into a structured JSON file. Feed it to Claude, ChatGPT, or any LLM to get help debugging, documenting, or extending your TouchDesigner projects.
 
+This is a fork of [jcksncllwy/td4llms](https://github.com/jcksncllwy/td4llms), created by Jackson Callaway. The exporter here is a rewrite that also documents the project's problems, references and changes. It's [offered upstream](https://github.com/jcksncllwy/td4llms/pull/13) as well.
+
 ## Why?
 
 TouchDesigner's `.toe` files are binary — LLMs can't read them. TD4LLMs bridges that gap by exporting a complete, human-readable representation of your network that gives an LLM full context about your project's structure.
 
 ## Quick Start
 
-1. Paste `export_network.py` into a Text DAT named `export_network`, inside the COMP you want to export.
+1. Download the [latest release](https://github.com/SkyeX/td4llms/releases/latest), and paste `export_network.py` into a Text DAT named `export_network`, inside the COMP you want to export.
 2. Run it: right-click the DAT and choose **Run Script**, or select it and press Cmd/Ctrl+R.
 3. Next to your `.toe` file you'll find `<project>_network_export.json` and a `<project>_network_export_files/` folder. Start with `00_README.md` in that folder.
 4. Point your LLM at those files, or paste the JSON into the conversation.
@@ -121,4 +123,4 @@ update_claude_md()
 
 ## License
 
-MIT
+MIT. The original TD4LLMs is copyright Jackson Callaway; see [LICENSE](LICENSE).

@@ -1,3 +1,10 @@
+# export_network.py
+# Exports a TouchDesigner network, and the problems in it, to JSON for an LLM to read.
+#
+# v2026-12-08.32 · 2026-12-08 · index census, cross-COMP connections, connections TSV, SYSTEM_COMPS list
+# v2026-12-06.31 · 2026-12-06 · OUTPUT_MODE, JSONL output and the relationship graph
+# v2026-12-06.30 · 2026-12-06 · rewrite of the original TD4LLMs exporter: diagnostics, references, change tracking
+
 """
 export_network.py   Version 2026-12-08.32
 
