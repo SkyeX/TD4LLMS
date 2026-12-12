@@ -12,7 +12,7 @@ TouchDesigner's `.toe` files are binary — LLMs can't read them. TD4LLMs bridge
 
 ## Quick Start
 
-1. Download the [latest release](https://github.com/SkyeX/td4llms/releases/latest), and paste `export_network.py` into a Text DAT named `export_network`, inside the COMP you want to export.
+1. Download the [latest release](https://github.com/SkyeX/TD4LLMS/releases/latest), and paste `export_network.py` into a Text DAT named `export_network`, inside the COMP you want to export.
 2. Run it: right-click the DAT and choose **Run Script**, or select it and press Cmd/Ctrl+R.
 3. Next to your `.toe` file you'll find `<project>_network_export.json` and a `<project>_network_export_files/` folder. Start with `00_README.md` in that folder.
 4. Point your LLM at those files, or paste the JSON into the conversation.
